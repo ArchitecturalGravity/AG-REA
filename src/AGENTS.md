@@ -16,6 +16,7 @@ node: branch
 parent: "/AGENTS.md"
 path: "/src/"
 children: [
+    "/src/adb/AGENTS.md",
     "/src/android/AGENTS.md",
     "/src/application/AGENTS.md",
     "/src/artifacts/AGENTS.md",
@@ -35,6 +36,7 @@ children: [
     "/src/inspector/AGENTS.md",
     "/src/javascript/AGENTS.md",
     "/src/kernel/AGENTS.md",
+    "/src/kuna/AGENTS.md",
     "/src/main/AGENTS.md",
     "/src/native/AGENTS.md",
     "/src/ports/AGENTS.md",
@@ -42,6 +44,7 @@ children: [
     "/src/providers/AGENTS.md",
     "/src/resources/AGENTS.md",
     "/src/server/AGENTS.md",
+    "/src/uefi/AGENTS.md",
     "/src/windows/AGENTS.md",
   ]
 ---

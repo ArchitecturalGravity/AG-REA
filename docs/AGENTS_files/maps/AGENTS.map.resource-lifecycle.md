@@ -1,6 +1,7 @@
 ---
 references: [
     "/docs/development/tool-design.md",
+    "/docs/development/testing.md",
     "/src/filesystem/AGENTS.md",
     "/src/resources/AGENTS.md",
     "/src/process/AGENTS.md",

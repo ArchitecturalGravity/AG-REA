@@ -16,8 +16,12 @@ node: branch
 parent: "/src/AGENTS.md"
 path: "/src/application/"
 children: [
+    "/src/application/analysisView/AGENTS.md",
     "/src/application/binary/AGENTS.md",
+    "/src/application/binaryDiagnostics/AGENTS.md",
     "/src/application/desktop/AGENTS.md",
+    "/src/application/environment/AGENTS.md",
+    "/src/application/investigation/AGENTS.md",
     "/src/application/javascript/AGENTS.md",
     "/src/application/reverse/AGENTS.md",
   ]

@@ -16,6 +16,7 @@ node: branch
 parent: "/src/AGENTS.md"
 path: "/src/artifacts/"
 children: [
+    "/src/artifacts/apple/AGENTS.md",
     "/src/artifacts/inventory/AGENTS.md",
   ]
 ---

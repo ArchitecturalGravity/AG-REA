@@ -18,6 +18,9 @@ maps:
   - file: "/docs/AGENTS_files/maps/AGENTS.map.release-qualification.md"
     context: "Package qualification and release publication boundaries."
 
+  - file: "/docs/AGENTS_files/maps/AGENTS.map.evidence-resolution.md"
+    context: "Evidence record identity, retention, analysis views and MCP delivery."
+
 routes:
   - file: "/docs/AGENTS_files/routes/AGENTS.route.tool-change.md"
     context: "Replay context for a recurring shared tool contract change."
