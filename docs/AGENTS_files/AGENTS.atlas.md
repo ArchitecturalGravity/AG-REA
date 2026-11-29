@@ -57,6 +57,9 @@ maps:
   - file: "/docs/AGENTS_files/maps/AGENTS.map.artifact-extraction.md"
     context: "Selected artifact extraction, admitted inventory handoff, output ownership and retained extraction views."
 
+  - file: "/docs/AGENTS_files/maps/AGENTS.map.setup-and-registration.md"
+    context: "Reviewed setup, native MCP client registration, ownership-aware removal and setup regression verification."
+
 routes:
   - file: "/docs/AGENTS_files/routes/AGENTS.route.tool-change.md"
     context: "Replay context for a recurring shared tool contract change."
