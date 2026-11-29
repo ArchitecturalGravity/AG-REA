@@ -78,7 +78,7 @@ export default defineConfig({
       });
     },
   },
-  srcExclude: ["readme/**"],
+  srcExclude: ["readme/**", "**/AGENTS.md", "AGENTS_files/**"],
   themeConfig: {
     nav: [
       { text: "Get started", link: "/installation" },

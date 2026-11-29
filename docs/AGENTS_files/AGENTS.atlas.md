@@ -1,0 +1,29 @@
+---
+maps:
+  - file: "/docs/AGENTS_files/maps/AGENTS.map.tool-contracts.md"
+    context: "Shared CLI/MCP tool contract changes and delivery."
+
+  - file: "/docs/AGENTS_files/maps/AGENTS.map.provider-integration.md"
+    context: "Provider selection, adapter boundaries and real-provider verification."
+
+  - file: "/docs/AGENTS_files/maps/AGENTS.map.resource-lifecycle.md"
+    context: "Input identity, ownership, cancellation and cleanup across resource boundaries."
+
+  - file: "/docs/AGENTS_files/maps/AGENTS.map.documentation-and-website.md"
+    context: "Canonical documentation and public website claim maintenance."
+
+  - file: "/docs/AGENTS_files/maps/AGENTS.map.skill-distribution.md"
+    context: "Authored REA skill, generated copies and distribution verification."
+
+  - file: "/docs/AGENTS_files/maps/AGENTS.map.release-qualification.md"
+    context: "Package qualification and release publication boundaries."
+
+routes:
+  - file: "/docs/AGENTS_files/routes/AGENTS.route.tool-change.md"
+    context: "Replay context for a recurring shared tool contract change."
+
+  - file: "/docs/AGENTS_files/routes/AGENTS.route.documentation-change.md"
+    context: "Replay context for changing a product documentation claim or guide."
+---
+
+# AGENTS.atlas.md
