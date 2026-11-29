@@ -1,0 +1,14 @@
+---
+references: [
+    "/docs/development/tool-design.md",
+    "/src/filesystem/AGENTS.md",
+    "/src/resources/AGENTS.md",
+    "/src/process/AGENTS.md",
+    "/tests/boundary/AGENTS.md",
+    "/tests/process-global/AGENTS.md",
+  ]
+---
+
+# AGENTS.map.resource-lifecycle.md
+
+This map contains references for input identity, ownership, cancellation and cleanup across resource boundaries.

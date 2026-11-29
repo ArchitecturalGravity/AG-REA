@@ -1,3 +1,44 @@
+---
+additional_context_file_types:
+  atlas:
+    file_name_pattern: "/docs/AGENTS_files/AGENTS.atlas.md"
+    purpose: "Indexes available maps and routes"
+    when_to_read: "Read when deciding which maps or routes are relevant to the task"
+  map:
+    file_name_pattern: "/docs/AGENTS_files/maps/AGENTS.map.<name>.md"
+    purpose: "Points to context for one area, workflow, or concern"
+    when_to_read: "Read when task matches the map name, area, workflow, or concern"
+  route:
+    file_name_pattern: "/docs/AGENTS_files/routes/AGENTS.route.<name>.md"
+    purpose: "Defines an ordered traversal for context replay to rehydrate the agent's context to a prior state"
+    when_to_read: "Read when task setup depends on reviewing context in a specific sequence"
+node: branch
+parent: "/AGENTS.md"
+path: "/website/"
+children: [
+    "/website/evidence/AGENTS.md",
+    "/website/locales/AGENTS.md",
+    "/website/public/AGENTS.md",
+    "/website/templates/AGENTS.md",
+  ]
+---
+
+# /website/AGENTS.md
+
+## Node Orientation
+
+### Overview
+- Public product website, case studies, templates and translation catalogs.
+
+### Frame
+- Separate authored English source, translated catalog entries and generated public artifacts.
+
+### Inclusion
+- Find the website maintenance rules preserved below and the website README.
+
+### Notes
+- Public claims should resolve to current product documentation or attributed case-study evidence.
+
 # Website maintenance
 
 > A good website is like a good paper: easy to follow, clear and concise, with a clean, refined presentation.
