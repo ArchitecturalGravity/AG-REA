@@ -4,6 +4,7 @@ references: [
     "/docs/development/testing.md",
     "/src/filesystem/AGENTS.md",
     "/src/resources/AGENTS.md",
+    "/src/providers/AGENTS.md",
     "/src/process/AGENTS.md",
     "/tests/boundary/AGENTS.md",
     "/tests/process-global/AGENTS.md",

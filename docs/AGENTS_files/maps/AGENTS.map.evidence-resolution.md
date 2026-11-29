@@ -1,6 +1,7 @@
 ---
 references: [
     "/src/domain/AGENTS.md",
+    "/src/domain/analysisView/AGENTS.md",
     "/src/application/investigation/AGENTS.md",
     "/src/application/analysisView/AGENTS.md",
     "/src/server/AGENTS.md",
