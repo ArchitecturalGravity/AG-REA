@@ -60,6 +60,9 @@ maps:
   - file: "/docs/AGENTS_files/maps/AGENTS.map.setup-and-registration.md"
     context: "Reviewed setup, native MCP client registration, ownership-aware removal and setup regression verification."
 
+  - file: "/docs/AGENTS_files/maps/AGENTS.map.apple-application-analysis.md"
+    context: "Apple application inventory projection, bundle-resource admission and static dylib resolution."
+
 routes:
   - file: "/docs/AGENTS_files/routes/AGENTS.route.tool-change.md"
     context: "Replay context for a recurring shared tool contract change."

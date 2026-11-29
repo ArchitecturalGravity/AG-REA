@@ -29,7 +29,8 @@ children: []
 - Distinguish caller-selected images or resources from malformed, truncated or changed input; retain the source basis of decoded facts.
 
 ### Inclusion
-- Start with `/src/domain/apple/machoImageSelection.ts` for image selection, `/src/domain/apple/interfaceBuilderGraph.ts` for graph projection, or the relevant property-list and archive model.
+- Start with `appleApplication.ts` for authenticated inventory projection; runtime-family hints and bridge candidates do not establish runtime calls.
+- Use `machoImageSelection.ts` for image selection, `dylibResolution.ts` for static load resolution, or `interfaceBuilderGraph.ts` for resource graph projection.
 
 ### Notes
 - Resource-backed decoding is in `/src/artifacts/apple/AGENTS.md`; native investigation readers are under `/src/native/AGENTS.md`.
