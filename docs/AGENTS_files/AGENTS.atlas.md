@@ -24,6 +24,9 @@ maps:
   - file: "/docs/AGENTS_files/maps/AGENTS.map.desktop-build.md"
     context: "Desktop build-computer capture, export, witness and solver measurement."
 
+  - file: "/docs/AGENTS_files/maps/AGENTS.map.browser-scenario-capture.md"
+    context: "Controlled browser-scenario admission, execution, Evidence capture and retained views."
+
   - file: "/docs/AGENTS_files/maps/AGENTS.map.environment-replay.md"
     context: "Capture-derived API environment manifests, replay, state and bundles."
 
