@@ -30,6 +30,7 @@ children: []
 
 ### Inclusion
 - Locate binary-specific application files here; composition is `/src/composition/binary.ts`.
+- `BundleResourceSession.ts` combines resource-operation clients; bundle root and executable selection are resolved in `/src/application/AppBundleExecutable.ts`.
 
 ### Notes
 - Use the binary and native guides for the requested workflow's verified scope.
