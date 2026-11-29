@@ -39,6 +39,9 @@ maps:
   - file: "/docs/AGENTS_files/maps/AGENTS.map.release-exposure.md"
     context: "Static release-artifact exposure reports, check semantics, owner composition and bounded scanning."
 
+  - file: "/docs/AGENTS_files/maps/AGENTS.map.managed-evidence-workflows.md"
+    context: "Managed Evidence member comparison, native-boundary verification, reconstruction import and application graph projection."
+
 routes:
   - file: "/docs/AGENTS_files/routes/AGENTS.route.tool-change.md"
     context: "Replay context for a recurring shared tool contract change."
