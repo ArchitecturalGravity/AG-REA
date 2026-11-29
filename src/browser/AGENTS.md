@@ -33,6 +33,7 @@ children: [
 
 ### Inclusion
 - Locate scenario providers, CDP connections, source assets, runtime execution and history subtrees here.
+- For controlled scenarios, start with `PlaywrightBrowserScenarioProvider.ts` and `PlaywrightScenarioSession.ts`; shared Evidence validation and promotion are in `/src/application/BrowserScenarioCaptureService.ts`.
 
 ### Notes
 - Use the declared entry files and `/docs/guides/web/browser-scenario-contract.md` for the public scenario boundary.
