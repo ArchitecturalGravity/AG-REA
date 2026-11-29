@@ -42,6 +42,9 @@ maps:
   - file: "/docs/AGENTS_files/maps/AGENTS.map.managed-evidence-workflows.md"
     context: "Managed Evidence member comparison, native-boundary verification, reconstruction import and application graph projection."
 
+  - file: "/docs/AGENTS_files/maps/AGENTS.map.uefi-firmware-evidence.md"
+    context: "UEFI flash inspection, targeted extraction and retained Evidence views."
+
 routes:
   - file: "/docs/AGENTS_files/routes/AGENTS.route.tool-change.md"
     context: "Replay context for a recurring shared tool contract change."
