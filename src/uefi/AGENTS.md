@@ -32,4 +32,5 @@ children: []
 - Use `UefiFormatProbe.ts`, `UefiArtifactReader.ts` and `UefiAnalysisProvider.ts`; artifact inventory consumes the declared reader boundary.
 
 ### Notes
+- Resolve canonical request and result semantics in `/src/domain/uefi/uefiFirmwareAnalysis.ts` and public delivery in `/src/contracts/uefi/uefiToolContracts.ts`.
 - Consult `/docs/guides/firmware/firmware-analysis.md` for the public workflow; preserve examined coverage and limitations.
