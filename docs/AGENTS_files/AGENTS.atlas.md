@@ -54,6 +54,9 @@ maps:
   - file: "/docs/AGENTS_files/maps/AGENTS.map.native-function-matching.md"
     context: "Native function matching across builds, authenticated inventory and observation admission, pairing semantics and retained views."
 
+  - file: "/docs/AGENTS_files/maps/AGENTS.map.artifact-extraction.md"
+    context: "Selected artifact extraction, admitted inventory handoff, output ownership and retained extraction views."
+
 routes:
   - file: "/docs/AGENTS_files/routes/AGENTS.route.tool-change.md"
     context: "Replay context for a recurring shared tool contract change."

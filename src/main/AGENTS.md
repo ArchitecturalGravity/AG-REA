@@ -29,7 +29,7 @@ children: []
 - Separate eager and deferred startup from transport-specific operation behavior.
 
 ### Inclusion
-- Locate owned MCP servers and startup input/runtime assembly here, plus the root `src/main.ts` entry.
+- Locate owned MCP servers and startup input/runtime assembly here, plus the repository entry `/src/main.ts`.
 
 ### Notes
 - Trace startup admission and cleanup through `/src/server/AGENTS.md` and `/src/composition/AGENTS.md`.

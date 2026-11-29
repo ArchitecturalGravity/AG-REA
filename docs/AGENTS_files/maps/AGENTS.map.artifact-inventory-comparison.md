@@ -1,10 +1,9 @@
 ---
 references: [
-    "/docs/reference/mcp-contracts.md",
+    "/src/contracts/artifactToolContracts.ts",
     "/src/artifacts/inventory/AGENTS.md",
     "/src/contracts/artifactComparisonContracts.ts",
-    "/src/application/artifacts/ArtifactPathInspection.ts",
-    "/src/application/artifacts/ArtifactComparisonEvidence.ts",
+    "/src/application/artifacts/AGENTS.md",
     "/src/domain/artifactInventoryEvidence.ts",
     "/src/domain/artifactComparison.ts",
     "/src/domain/analysisView/artifactInventoryView.ts",
