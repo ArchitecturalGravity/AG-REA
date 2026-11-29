@@ -29,7 +29,8 @@ children: []
 - Separate runtime settings, per-call controls and launch-only admission; do not turn delivery limits into refusals.
 
 ### Inclusion
-- Find registered analysis settings and limit owners here.
+- Use `analysisSettings.ts` for launch seed admission and `runtimeAnalysisSettings.ts` for accepted setting reads.
+- The registered setting definitions are in `/src/domain/analysisSettingDefinitions.ts`.
 
 ### Notes
 - Consult `/docs/reference/limits-and-recovery.md` before changing an effective limit.

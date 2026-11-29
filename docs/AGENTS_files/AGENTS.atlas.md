@@ -63,6 +63,9 @@ maps:
   - file: "/docs/AGENTS_files/maps/AGENTS.map.apple-application-analysis.md"
     context: "Apple application inventory projection, bundle-resource admission and static dylib resolution."
 
+  - file: "/docs/AGENTS_files/maps/AGENTS.map.runtime-analysis-settings.md"
+    context: "Runtime analysis setting registration, accepted operation snapshots, limit admission and recovery verification."
+
 routes:
   - file: "/docs/AGENTS_files/routes/AGENTS.route.tool-change.md"
     context: "Replay context for a recurring shared tool contract change."
