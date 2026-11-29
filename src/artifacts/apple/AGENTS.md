@@ -29,7 +29,7 @@ children: []
 - Separate format interpretation and decode budgets from admitted source identity and resource ownership.
 
 ### Inclusion
-- Locate `KeyedArchiveReader.ts`, `InterfaceBuilderAnalysis.ts` and `AppleAssetCatalogAnalysis.ts`; shared Apple format semantics live in `/src/domain/apple/`.
+- Locate `KeyedArchiveReader.ts`, `InterfaceBuilderAnalysis.ts` and `AppleAssetCatalogAnalysis.ts`; shared Apple format semantics live in `/src/domain/apple/AGENTS.md`.
 
 ### Notes
 - Consult `/docs/guides/apple/apple-application-analysis.md` for public workflow scope.

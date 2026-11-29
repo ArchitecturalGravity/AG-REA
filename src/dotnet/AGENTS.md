@@ -26,7 +26,7 @@ children: []
 - Managed static assembly and metadata provider implementation.
 
 ### Frame
-- Distinguish assembly format observations from application-level managed workflows.
+- Distinguish static assembly inspection from metadata and derived semantics in `/src/domain/managed/AGENTS.md` and application-level managed workflows.
 
 ### Inclusion
 - Locate metadata readers, validation and provider output projection here.
