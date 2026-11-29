@@ -30,6 +30,15 @@ maps:
   - file: "/docs/AGENTS_files/maps/AGENTS.map.offline-api-contracts.md"
     context: "Offline OpenAPI and GraphQL declaration inventory, source admission and retained views."
 
+  - file: "/docs/AGENTS_files/maps/AGENTS.map.process-capture.md"
+    context: "Process scenario preparation, capture lifecycle and comparison of authenticated Evidence."
+
+  - file: "/docs/AGENTS_files/maps/AGENTS.map.javascript-application-graphs.md"
+    context: "JavaScript application graph construction, runtime reconciliation and retained graph workflows."
+
+  - file: "/docs/AGENTS_files/maps/AGENTS.map.release-exposure.md"
+    context: "Static release-artifact exposure reports, check semantics, owner composition and bounded scanning."
+
 routes:
   - file: "/docs/AGENTS_files/routes/AGENTS.route.tool-change.md"
     context: "Replay context for a recurring shared tool contract change."

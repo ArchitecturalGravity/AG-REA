@@ -29,7 +29,8 @@ children: []
 - Separate application-level orchestration from source decoding and runtime capture.
 
 ### Inclusion
-- Locate JavaScript operation orchestration here; corresponding provider work is in `/src/javascript/AGENTS.md` and `/src/browser/AGENTS.md`.
+- Start with `JavaScriptApplicationService.ts` for static graph construction, `JavaScriptRuntimeReconciliationService.ts` for static/runtime Evidence reconciliation, or `JavaScriptApplicationWorkflowService.ts` for graph-derived traces and comparisons.
+- Provider work is in `/src/javascript/AGENTS.md` and `/src/browser/AGENTS.md`; graph interpretation is in `/src/domain/javascript/AGENTS.md`.
 
 ### Notes
 - Use `/docs/guides/javascript/javascript-application-workflows.md` for the public workflow.

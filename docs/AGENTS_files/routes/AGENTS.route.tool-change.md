@@ -33,6 +33,18 @@ route_steps:
     task: "Find the shared operation and identify affected adapters."
 
   6:
+    read: "/src/cli/AGENTS.md"
+    expected_context: "CLI argument and result delivery boundaries."
+    step_reason: "Resolve shell-facing registration and delivery after identifying shared behavior."
+    task: "Identify CLI registration, input parsing and Evidence delivery affected by the contract change."
+
+  7:
+    read: "/src/server/AGENTS.md"
+    expected_context: "MCP handler binding, schema advertisement and transport result projection."
+    step_reason: "Resolve the other public adapter before selecting parity and schema checks."
+    task: "Identify MCP handler, advertised schema and result delivery changes; compare them with the CLI contract."
+
+  8:
     read: "/docs/development/testing.md"
     expected_context: "Focused, boundary and acceptance test selection; real-provider and schema verification scope."
     step_reason: "Choose verification after the affected operation and boundary are known."
