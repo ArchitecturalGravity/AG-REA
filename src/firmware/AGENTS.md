@@ -29,7 +29,7 @@ children: []
 - Distinguish external extractor reports from local parsed format facts.
 
 ### Inclusion
-- Find command, provider, release identity and report handling here; artifact-format readers also exist in `/src/artifacts/AGENTS.md`.
+- Find command, provider, release identity and report handling here; byte-format semantics are in `/src/domain/firmware/AGENTS.md` and artifact readers in `/src/artifacts/AGENTS.md`.
 
 ### Notes
 - Use `/docs/guides/firmware/firmware-analysis.md` for engine prerequisites and coverage.

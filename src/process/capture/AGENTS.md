@@ -32,4 +32,4 @@ children: []
 - Use `ProcessHarness.ts`, `ProcessCaptureLifecycle.ts` and `ProcessCaptureRead.ts` to trace capture execution, completion and reads.
 
 ### Notes
-- Consult `/docs/guides/runtime/process-capture.md` and the applicable lifecycle tests.
+- Capture schema and comparison semantics are in `/src/domain/process/AGENTS.md`; consult `/docs/guides/runtime/process-capture.md` and the applicable lifecycle tests.
