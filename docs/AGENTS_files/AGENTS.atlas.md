@@ -27,6 +27,9 @@ maps:
   - file: "/docs/AGENTS_files/maps/AGENTS.map.environment-replay.md"
     context: "Capture-derived API environment manifests, replay, state and bundles."
 
+  - file: "/docs/AGENTS_files/maps/AGENTS.map.offline-api-contracts.md"
+    context: "Offline OpenAPI and GraphQL declaration inventory, source admission and retained views."
+
 routes:
   - file: "/docs/AGENTS_files/routes/AGENTS.route.tool-change.md"
     context: "Replay context for a recurring shared tool contract change."
