@@ -23,6 +23,7 @@ children: [
     "/src/application/environment/AGENTS.md",
     "/src/application/investigation/AGENTS.md",
     "/src/application/javascript/AGENTS.md",
+    "/src/application/native/AGENTS.md",
     "/src/application/reverse/AGENTS.md",
   ]
 ---

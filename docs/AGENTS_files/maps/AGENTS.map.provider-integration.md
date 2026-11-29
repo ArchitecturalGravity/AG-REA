@@ -3,6 +3,7 @@ references: [
     "/CONTRIBUTING.md",
     "/scripts/lib/module-layers.mjs",
     "/src/ports/AGENTS.md",
+    "/src/providers/AGENTS.md",
     "/src/composition/AGENTS.md",
     "/docs/development/testing.md",
     "/docs/README.md",

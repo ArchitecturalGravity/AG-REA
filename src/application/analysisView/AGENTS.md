@@ -29,7 +29,7 @@ children: []
 - Distinguish source Evidence, projected views and retention; a projection does not replace the original record.
 
 ### Inclusion
-- Use `AnalysisViewService.ts`, `evidenceFileSource.ts` and `AnalysisViewRetention.ts`; domain projection semantics live under `/src/domain/analysisView/`.
+- Use `AnalysisViewService.ts`, `evidenceFileSource.ts` and `AnalysisViewRetention.ts`; domain projection semantics live under `/src/domain/analysisView/AGENTS.md`.
 
 ### Notes
 - For record ownership use `/src/application/investigation/AGENTS.md`; trace delivery through the relevant adapter.

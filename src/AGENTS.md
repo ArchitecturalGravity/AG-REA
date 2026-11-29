@@ -42,6 +42,7 @@ children: [
     "/src/ports/AGENTS.md",
     "/src/process/AGENTS.md",
     "/src/providers/AGENTS.md",
+    "/src/reference/AGENTS.md",
     "/src/resources/AGENTS.md",
     "/src/server/AGENTS.md",
     "/src/uefi/AGENTS.md",
@@ -60,7 +61,7 @@ children: [
 - The authoritative layer order, entry files and cross-provider exceptions are `/scripts/lib/module-layers.mjs`.
 
 ### Inclusion
-- Resolve domain, contracts, ports, providers, application, composition and delivery adapters by that table; unpartitioned provider units are covered here.
+- Resolve domain, contracts, ports, providers, application, composition and delivery adapters by that table; unpartitioned units are covered here, including the foundation and provider units in the layer table.
 
 ### Notes
 - For new units or import changes, consult `/CONTRIBUTING.md` and run `npm run verify:module-boundaries`.
