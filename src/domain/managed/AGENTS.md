@@ -32,4 +32,4 @@ children: []
 - Start with `/src/domain/managed/managedMetadataInventory.ts`, `/src/domain/managed/managedMemberComparison.ts`, `/src/domain/managed/managedApplicationGraph.ts` or `/src/domain/managed/managedReconstruction.ts`.
 
 ### Notes
-- Static assembly inspection is in `/src/dotnet/AGENTS.md`; shared managed workflow orchestration is under `/src/application/managed/`.
+- Static assembly inspection is in `/src/dotnet/AGENTS.md`; shared managed workflow orchestration is under `/src/application/managed/AGENTS.md`.

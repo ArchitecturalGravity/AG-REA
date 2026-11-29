@@ -29,7 +29,8 @@ children: []
 - Separate workflow coordination from platform capture and computer ownership.
 
 ### Inclusion
-- Locate desktop application orchestration here; host operations live in `/src/desktop/AGENTS.md`.
+- For ordinary capture, state and export use `DesktopApplicationCapture.ts`, `DesktopApplicationState.ts` and `DesktopApplicationExport.ts`.
+- For build-computer changes start with `DesktopBuildComputers.ts`, `DesktopBuildCapture.ts`, `DesktopBuildWitness.ts` or `DesktopBuildSolves.ts` by operation; host operations live in `/src/desktop/AGENTS.md`.
 
 ### Notes
 - Use the desktop documentation through `/docs/README.md` to resolve the operation contract.

@@ -33,3 +33,4 @@ children: []
 
 ### Notes
 - Corresponding workflow orchestration is `/src/application/desktop/AGENTS.md`.
+- AgentEnv Python protocol producers are scoped in `/bridge/agentenv/AGENTS.md`.

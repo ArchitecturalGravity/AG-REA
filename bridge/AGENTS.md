@@ -16,6 +16,7 @@ node: branch
 parent: "/AGENTS.md"
 path: "/bridge/"
 children: [
+    "/bridge/agentenv/AGENTS.md",
     "/bridge/ghidra/AGENTS.md",
   ]
 ---

@@ -30,6 +30,7 @@ children: []
 
 ### Inclusion
 - Start with `analysisView.ts`, `analysisViewBase.ts` and the relevant projector or `summarySchemas/` entry.
+- For capture-derived environment projections, start with `environmentManifestView.ts` and `environmentCoverageView.ts`; state modeling lives in the `environmentState*` files.
 
 ### Notes
 - Resolve admission and retained-view lifecycle in `/src/application/analysisView/AGENTS.md`.

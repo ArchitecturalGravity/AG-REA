@@ -21,6 +21,12 @@ maps:
   - file: "/docs/AGENTS_files/maps/AGENTS.map.evidence-resolution.md"
     context: "Evidence record identity, retention, analysis views and MCP delivery."
 
+  - file: "/docs/AGENTS_files/maps/AGENTS.map.desktop-build.md"
+    context: "Desktop build-computer capture, export, witness and solver measurement."
+
+  - file: "/docs/AGENTS_files/maps/AGENTS.map.environment-replay.md"
+    context: "Capture-derived API environment manifests, replay, state and bundles."
+
 routes:
   - file: "/docs/AGENTS_files/routes/AGENTS.route.tool-change.md"
     context: "Replay context for a recurring shared tool contract change."
