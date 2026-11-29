@@ -4,6 +4,8 @@ references: [
     "/src/domain/releaseExposure.ts",
     "/src/contracts/releaseExposureToolContracts.ts",
     "/src/application/releaseExposure/ReleaseExposureService.ts",
+    "/src/ports/releaseExposure/ReleaseExposurePort.ts",
+    "/src/composition/releaseExposure.ts",
     "/src/artifacts/ReleaseExposureReader.ts",
   ]
 ---
