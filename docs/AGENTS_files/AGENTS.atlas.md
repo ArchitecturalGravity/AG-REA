@@ -30,6 +30,9 @@ maps:
   - file: "/docs/AGENTS_files/maps/AGENTS.map.historical-web-network-captures.md"
     context: "Offline historical web-network capture admission, decoding, Evidence and retained HTTP/qlog views."
 
+  - file: "/docs/AGENTS_files/maps/AGENTS.map.pcap-capture-summaries.md"
+    context: "Saved pcap/pcapng summaries, selected-tool and snapshot admission, bounded aggregation, retained facets and verification."
+
   - file: "/docs/AGENTS_files/maps/AGENTS.map.offline-playwright-traces.md"
     context: "Offline Playwright trace ZIP admission, stream/member provenance, retained Evidence queries and public verification."
 
