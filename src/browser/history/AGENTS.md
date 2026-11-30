@@ -30,7 +30,8 @@ children: []
 
 ### Inclusion
 - Start with `HistoricalCaptureDecoder.ts` and mitmproxy/Node format adapters for capture snapshot and decoder lifecycle.
-- Use `QlogCapture.ts` for qlog event decoding; locate the offline Playwright trace reader separately.
+- Use `QlogCapture.ts` for qlog event decoding.
+- For offline Playwright trace ZIP inspection, start with `playwrightTrace/PlaywrightTraceDecoder.ts` for stream profile pairing and follow its stream and inventory helpers for member/line attribution.
 
 ### Notes
 - Verify attribution and sensitive transport-field redaction against the captured-source contract.
