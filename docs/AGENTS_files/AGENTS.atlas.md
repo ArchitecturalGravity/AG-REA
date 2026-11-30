@@ -65,6 +65,8 @@ maps:
 
   - file: "/docs/AGENTS_files/maps/AGENTS.map.runtime-analysis-settings.md"
     context: "Runtime analysis setting registration, accepted operation snapshots, limit admission and recovery verification."
+  - file: "/docs/AGENTS_files/maps/AGENTS.map.android-manifest-evidence.md"
+    context: "Decoded Android manifest root/package semantics, static component Evidence, Apktool metadata consistency and retained views."
 
 routes:
   - file: "/docs/AGENTS_files/routes/AGENTS.route.tool-change.md"
