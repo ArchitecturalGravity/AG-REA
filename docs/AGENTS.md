@@ -39,4 +39,4 @@ children: [
 - Physical documentation paths and public routes are separate; `/docs/.vitepress/documentation.ts` owns the categorized routes.
 
 ### Notes
-- Agent context files under `AGENTS_files/` and `AGENTS.md` are not product guides.
+- Agent context files under `/docs/AGENTS_files/` and `/docs/AGENTS.md` are not product guides.

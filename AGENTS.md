@@ -40,7 +40,7 @@ children: [
 - Navigate by the owner of a fact or behavior, then the consuming adapter.
 
 ### Inclusion
-- For cross-tree concerns use the atlas; use scoped guidance only as needed.
+- For cross-tree concerns, use the [context atlas](docs/AGENTS_files/AGENTS.atlas.md) to find the matching map or route.
 
 ### Notes
 - Plugin manifests, assets, notices, patches and other unpartitioned paths remain in root scope.
