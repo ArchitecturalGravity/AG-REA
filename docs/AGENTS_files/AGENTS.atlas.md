@@ -106,6 +106,11 @@ maps:
 
   - file: "/docs/AGENTS_files/maps/AGENTS.map.javascript-source-maps.md"
     context: "JavaScript source-map attribution across local artifact analysis, browser capture and offline generated-position tracing."
+  - file: "/docs/AGENTS_files/maps/AGENTS.map.signal-recordings.md"
+    context: "Installed sigrok decoder discovery, saved recording decoding, selector admission and literal output paging."
+
+  - file: "/docs/AGENTS_files/maps/AGENTS.map.sqlite-database-snapshots.md"
+    context: "SQLite runtime capability, database/WAL snapshot admission, bounded row/schema inspection and CLI/MCP parity."
 
 routes:
   - file: "/docs/AGENTS_files/routes/AGENTS.route.tool-change.md"
