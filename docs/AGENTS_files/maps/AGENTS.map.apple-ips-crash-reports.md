@@ -12,4 +12,4 @@ references: [
 
 # AGENTS.map.apple-ips-crash-reports.md
 
-This map contains references for apple IPS crash report field and frame observations, bounded Mach-O/dSYM joins and shared diagnostic verification.
+This map contains references for Apple IPS crash report field and frame observations, bounded Mach-O/dSYM joins and shared diagnostic verification.

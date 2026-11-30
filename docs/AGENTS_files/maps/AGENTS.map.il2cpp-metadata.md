@@ -13,4 +13,4 @@ references: [
 
 # AGENTS.map.il2cpp-metadata.md
 
-This map contains references for unity IL2CPP metadata inventory, optional native-binary linkage, retained rows and Ghidra seed publication.
+This map contains references for Unity IL2CPP metadata inventory, optional native-binary linkage, retained rows and Ghidra seed publication.

@@ -12,4 +12,4 @@ references: [
 
 # AGENTS.map.model-artifact-evidence.md
 
-This map contains references for gGUF and safetensors metadata and tensor declarations, scoped file identity, partial Evidence and retained queries.
+This map contains references for GGUF and safetensors metadata and tensor declarations, scoped file identity, partial Evidence and retained queries.
