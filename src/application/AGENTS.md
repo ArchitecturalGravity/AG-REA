@@ -28,8 +28,10 @@ children: [
     "/src/application/javascript/AGENTS.md",
     "/src/application/managed/AGENTS.md",
     "/src/application/native/AGENTS.md",
+    "/src/application/ntfs/AGENTS.md",
     "/src/application/process/AGENTS.md",
     "/src/application/reverse/AGENTS.md",
+    "/src/application/sqlite/AGENTS.md",
   ]
 ---
 

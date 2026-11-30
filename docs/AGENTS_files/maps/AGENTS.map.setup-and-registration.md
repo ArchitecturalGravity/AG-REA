@@ -7,7 +7,7 @@ references: [
     "/src/application/Uninstall.ts",
     "/src/cli/setupCommands.ts",
     "/src/cli/mcpRegistration.ts",
-    "/tests/acceptance/setup/",
+    "/tests/acceptance/setup/AGENTS.md",
     "/scripts/verify-package-setup.mjs",
   ]
 ---

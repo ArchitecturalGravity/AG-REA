@@ -45,6 +45,7 @@ children: [
     "/src/reference/AGENTS.md",
     "/src/resources/AGENTS.md",
     "/src/server/AGENTS.md",
+    "/src/sqlite/AGENTS.md",
     "/src/uefi/AGENTS.md",
     "/src/windows/AGENTS.md",
   ]

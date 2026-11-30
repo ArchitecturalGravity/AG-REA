@@ -7,7 +7,7 @@ references: [
     "/src/domain/javascript/javascriptSourceMapPaths.ts",
     "/src/browser/WebSourceMapFetcher.ts",
     "/src/application/WebSourceLocationService.ts",
-    "/src/javascript/sourceMaps/SourceMapDecoder.ts",
+    "/src/javascript/sourceMaps/AGENTS.md",
     "/scripts/verify-browser-source-maps.mjs",
   ]
 ---

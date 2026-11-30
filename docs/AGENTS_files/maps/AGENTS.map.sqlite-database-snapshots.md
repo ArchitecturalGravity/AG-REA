@@ -3,11 +3,8 @@ references: [
     "/docs/guides/data/sqlite-databases.md",
     "/src/contracts/sqlite/sqliteToolContracts.ts",
     "/src/domain/sqlite/sqliteDatabase.ts",
-    "/src/application/sqlite/SqliteDatabaseCapability.ts",
-    "/src/application/sqlite/SqliteDatabaseService.ts",
-    "/src/sqlite/SqliteDatabaseProvider.ts",
-    "/src/sqlite/SqliteDatabaseSnapshot.ts",
-    "/src/sqlite/SqliteDatabaseInspection.ts",
+    "/src/application/sqlite/AGENTS.md",
+    "/src/sqlite/AGENTS.md",
     "/tests/acceptance/sqliteDatabaseCli.test.ts",
   ]
 ---

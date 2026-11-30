@@ -4,8 +4,7 @@ references: [
     "/src/domain/windows/AGENTS.md",
     "/src/artifacts/NtfsMftArtifactReader.ts",
     "/src/contracts/ntfsJournalToolContracts.ts",
-    "/src/application/ntfs/NtfsJournalService.ts",
-    "/src/application/ntfs/NtfsJournalPaging.test.ts",
+    "/src/application/ntfs/AGENTS.md",
     "/tests/boundary/mcp/ntfsJournal.test.ts",
   ]
 ---

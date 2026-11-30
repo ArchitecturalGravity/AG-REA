@@ -17,6 +17,7 @@ parent: "/src/AGENTS.md"
 path: "/src/javascript/"
 children: [
     "/src/javascript/analysis/AGENTS.md",
+    "/src/javascript/sourceMaps/AGENTS.md",
   ]
 ---
 

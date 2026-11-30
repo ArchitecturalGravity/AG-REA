@@ -5,7 +5,7 @@ references: [
     "/src/domain/playwrightTrace/playwrightTrace.ts",
     "/src/domain/playwrightTrace/playwrightTraceQuery.ts",
     "/src/application/playwrightTrace/PlaywrightTraceService.ts",
-    "/src/browser/history/playwrightTrace/PlaywrightTraceDecoder.ts",
+    "/src/browser/history/playwrightTrace/AGENTS.md",
     "/src/domain/analysisView/playwrightTraceView.ts",
     "/tests/acceptance/applications/playwrightTrace.test.ts",
   ]
