@@ -19,6 +19,7 @@ children: [
     "/src/artifacts/apple/AGENTS.md",
     "/src/artifacts/extraction/AGENTS.md",
     "/src/artifacts/inventory/AGENTS.md",
+    "/src/artifacts/pyinstaller/AGENTS.md",
   ]
 ---
 

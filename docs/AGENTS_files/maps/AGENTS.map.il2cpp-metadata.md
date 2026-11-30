@@ -4,9 +4,8 @@ references: [
     "/src/contracts/il2cpp/il2cppToolContracts.ts",
     "/src/domain/il2cpp/il2cppMetadata.ts",
     "/src/application/il2cpp/Il2cppMetadataService.ts",
-    "/src/il2cpp/Il2cppMetadataProvider.ts",
+    "/src/il2cpp/AGENTS.md",
     "/src/domain/analysisView/il2cppMetadataView.ts",
-    "/src/il2cpp/Il2cppGhidraSeedWriter.ts",
     "/scripts/verify-il2cpp-metadata.mjs",
   ]
 ---

@@ -2,8 +2,7 @@
 references: [
     "/docs/guides/data/pcap-analysis.md",
     "/src/contracts/pcap/pcapToolContracts.ts",
-    "/src/pcap/PcapProvider.ts",
-    "/src/pcap/PcapOutput.ts",
+    "/src/pcap/AGENTS.md",
     "/src/domain/pcap/pcapEvidence.ts",
     "/src/domain/analysisView/pcapCaptureView.ts",
     "/scripts/verify-pcap.mjs",

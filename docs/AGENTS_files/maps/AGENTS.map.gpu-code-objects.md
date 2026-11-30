@@ -3,7 +3,7 @@ references: [
     "/docs/gpu-code-objects.md",
     "/src/contracts/gpu/gpuToolContracts.ts",
     "/src/application/gpu/GpuCodeObjectsService.ts",
-    "/src/gpu/GpuCodeObjectsProvider.ts",
+    "/src/gpu/AGENTS.md",
     "/src/domain/gpu/gpuCodeObjects.ts",
     "/src/domain/analysisView/gpuCodeObjectsView.ts",
     "/tests/acceptance/gpuCodeObjectsCli.test.ts",
