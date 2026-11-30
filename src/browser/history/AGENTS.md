@@ -26,10 +26,11 @@ children: []
 - Historical capture producers and offline decoding.
 
 ### Frame
-- Recorded requests and source evidence differ from live browser state.
+- Recorded HTTP exchanges and transport events are historical observations, not live browser state.
 
 ### Inclusion
-- Find historical capture decoder, mitmproxy/Node adapters and Playwright trace reader here.
+- Start with `HistoricalCaptureDecoder.ts` and mitmproxy/Node format adapters for capture snapshot and decoder lifecycle.
+- Use `QlogCapture.ts` for qlog event decoding; locate the offline Playwright trace reader separately.
 
 ### Notes
 - Verify attribution and sensitive transport-field redaction against the captured-source contract.
