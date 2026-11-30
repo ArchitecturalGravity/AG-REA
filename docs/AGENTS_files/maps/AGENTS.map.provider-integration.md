@@ -6,6 +6,7 @@ references: [
     "/src/providers/AGENTS.md",
     "/src/composition/AGENTS.md",
     "/docs/development/testing.md",
+    "/tests/boundary/providers/AGENTS.md",
     "/docs/README.md",
   ]
 ---

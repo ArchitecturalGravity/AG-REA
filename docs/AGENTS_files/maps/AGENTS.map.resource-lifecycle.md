@@ -7,7 +7,8 @@ references: [
     "/src/reference/AGENTS.md",
     "/src/providers/AGENTS.md",
     "/src/process/AGENTS.md",
-    "/tests/boundary/AGENTS.md",
+    "/tests/boundary/filesystem/AGENTS.md",
+    "/tests/boundary/process/AGENTS.md",
     "/tests/process-global/AGENTS.md",
   ]
 ---

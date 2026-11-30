@@ -17,8 +17,10 @@ parent: "/tests/AGENTS.md"
 path: "/tests/boundary/"
 children: [
     "/tests/boundary/cli/AGENTS.md",
+    "/tests/boundary/filesystem/AGENTS.md",
     "/tests/boundary/mcp/AGENTS.md",
     "/tests/boundary/process/AGENTS.md",
+    "/tests/boundary/providers/AGENTS.md",
   ]
 ---
 
@@ -33,7 +35,7 @@ children: [
 - Preserve failure, ownership, cancellation and structured outcome coverage at the relevant boundary.
 
 ### Inclusion
-- The CLI, MCP and process boundary projects have dedicated scopes; other domain-family and provider suites remain in the common boundary project.
+- CLI, MCP and process have dedicated test projects; filesystem and provider scopes organize tests within the common `boundary` project.
 
 ### Notes
 - Process-global tests have a separate scope under `/tests/process-global/AGENTS.md`.
