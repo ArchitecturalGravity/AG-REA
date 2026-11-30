@@ -68,6 +68,9 @@ maps:
   - file: "/docs/AGENTS_files/maps/AGENTS.map.android-manifest-evidence.md"
     context: "Decoded Android manifest root/package semantics, static component Evidence, Apktool metadata consistency and retained views."
 
+  - file: "/docs/AGENTS_files/maps/AGENTS.map.recorded-crash-evidence.md"
+    context: "Recorded Linux core inspection, source-bound note and thread facts, optional debugger mapping context and public verification."
+
 routes:
   - file: "/docs/AGENTS_files/routes/AGENTS.route.tool-change.md"
     context: "Replay context for a recurring shared tool contract change."
