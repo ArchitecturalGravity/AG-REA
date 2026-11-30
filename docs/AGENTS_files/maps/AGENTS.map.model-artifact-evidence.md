@@ -4,7 +4,7 @@ references: [
     "/src/contracts/model/modelToolContracts.ts",
     "/src/application/model/ModelArtifactService.ts",
     "/src/model/AGENTS.md",
-    "/src/domain/model/modelArtifactEvidence.ts",
+    "/src/domain/model/AGENTS.md",
     "/src/domain/analysisView/modelArtifactView.ts",
     "/tests/acceptance/modelArtifactCli.test.ts",
   ]

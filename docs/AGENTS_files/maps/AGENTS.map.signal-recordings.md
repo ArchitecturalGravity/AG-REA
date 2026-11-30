@@ -5,7 +5,7 @@ references: [
     "/src/domain/signals/signalDecoders.ts",
     "/src/domain/signals/signalRecording.ts",
     "/src/application/signals/SignalRecordingService.ts",
-    "/src/signals/SigrokRecordingProvider.ts",
+    "/src/signals/AGENTS.md",
     "/scripts/verify-signal-recording.mjs",
   ]
 ---

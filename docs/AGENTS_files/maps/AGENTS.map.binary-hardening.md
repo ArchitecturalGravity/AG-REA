@@ -4,7 +4,7 @@ references: [
     "/src/domain/native/binaryHardening.ts",
     "/src/contracts/native/binaryDiagnosticsToolContracts.ts",
     "/src/application/binaryDiagnostics/BinaryHardeningService.ts",
-    "/src/native/hardening/BinaryHardeningProvider.ts",
+    "/src/native/hardening/AGENTS.md",
     "/scripts/verify-binary-hardening.mjs",
   ]
 ---
