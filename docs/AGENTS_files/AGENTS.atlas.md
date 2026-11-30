@@ -80,6 +80,24 @@ maps:
   - file: "/docs/AGENTS_files/maps/AGENTS.map.recorded-crash-evidence.md"
     context: "Recorded Linux core inspection, source-bound note and thread facts, optional debugger mapping context and public verification."
 
+  - file: "/docs/AGENTS_files/maps/AGENTS.map.apk-signature-evidence.md"
+    context: "Static APK signature-scheme and signer Evidence, content digest checks, declared lineage and retained views."
+
+  - file: "/docs/AGENTS_files/maps/AGENTS.map.apple-ips-crash-reports.md"
+    context: "Apple IPS crash report field and frame observations, bounded Mach-O/dSYM joins and shared diagnostic verification."
+
+  - file: "/docs/AGENTS_files/maps/AGENTS.map.devicetree-evidence.md"
+    context: "Flattened devicetree snapshot admission, node and property facts, derived references, retained views and producer verification."
+
+  - file: "/docs/AGENTS_files/maps/AGENTS.map.gpu-code-objects.md"
+    context: "Static CUDA/HIP code-object inventory, selected payload decoding, target and kernel Evidence, and retained views."
+
+  - file: "/docs/AGENTS_files/maps/AGENTS.map.il2cpp-metadata.md"
+    context: "Unity IL2CPP metadata inventory, optional native-binary linkage, retained rows and Ghidra seed publication."
+
+  - file: "/docs/AGENTS_files/maps/AGENTS.map.model-artifact-evidence.md"
+    context: "GGUF and safetensors metadata and tensor declarations, scoped file identity, partial Evidence and retained queries."
+
 routes:
   - file: "/docs/AGENTS_files/routes/AGENTS.route.tool-change.md"
     context: "Replay context for a recurring shared tool contract change."
