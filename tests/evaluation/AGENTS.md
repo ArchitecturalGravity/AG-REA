@@ -23,13 +23,13 @@ children: []
 ## Node Orientation
 
 ### Overview
-- Architecture and lint guard regressions, test planning, model evaluations and package assessments.
+- Evaluation and package assessment suites.
 
 ### Frame
-- Distinguish deterministic repository checks from model-evaluation outcomes.
+- Distinguish evaluation criteria from a reproduced implementation failure.
 
 ### Inclusion
-- Find guard and verifier regressions here; model and package suites are under `/tests/evaluation/model-evals/` and `/tests/evaluation/package/`.
+- Find model-evaluation and package-related evaluation tests here.
 
 ### Notes
-- Interpret model-evaluation results with the relevant receipt and toolchain scope.
+- Use the relevant evaluation receipt and toolchain scope when interpreting results.
