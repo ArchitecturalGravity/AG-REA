@@ -6,7 +6,7 @@ references: [
     "/src/application/releaseExposure/ReleaseExposureService.ts",
     "/src/ports/releaseExposure/ReleaseExposurePort.ts",
     "/src/composition/releaseExposure.ts",
-    "/src/artifacts/ReleaseExposureReader.ts",
+    "/src/artifacts/releaseExposure/AGENTS.md",
   ]
 ---
 

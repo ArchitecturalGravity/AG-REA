@@ -17,9 +17,13 @@ parent: "/src/AGENTS.md"
 path: "/src/artifacts/"
 children: [
     "/src/artifacts/apple/AGENTS.md",
+    "/src/artifacts/deno/AGENTS.md",
     "/src/artifacts/extraction/AGENTS.md",
     "/src/artifacts/inventory/AGENTS.md",
+    "/src/artifacts/macosPkg/AGENTS.md",
+    "/src/artifacts/nodeSea/AGENTS.md",
     "/src/artifacts/pyinstaller/AGENTS.md",
+    "/src/artifacts/releaseExposure/AGENTS.md",
   ]
 ---
 
