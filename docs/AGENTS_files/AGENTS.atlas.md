@@ -27,6 +27,9 @@ maps:
   - file: "/docs/AGENTS_files/maps/AGENTS.map.browser-scenario-capture.md"
     context: "Controlled browser-scenario admission, execution, Evidence capture and retained views."
 
+  - file: "/docs/AGENTS_files/maps/AGENTS.map.historical-web-network-captures.md"
+    context: "Offline historical web-network capture admission, decoding, Evidence and retained HTTP/qlog views."
+
   - file: "/docs/AGENTS_files/maps/AGENTS.map.environment-replay.md"
     context: "Capture-derived API environment manifests, replay, state and bundles."
 
