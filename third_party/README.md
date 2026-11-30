@@ -22,10 +22,8 @@ git submodule update --init third_party/jadx-headless-mcp
 
 Normal REA builds and installed npm packages do not require this submodule or a
 Gradle build. Supply a separately obtained JAR with `REA_JADX_MCP_JAR`; REA never
-downloads engines during an analysis operation. Only a JAR from the pinned
-source above — `github.com/1013503897/jadx-headless-mcp`, release `v0.7.1`,
-SHA-256 `6e5eacf500b64292bfb73c49797c1958f6ee44646e43e868039ae7feb573ff75`,
-as recorded in `src/android/JadxRelease.ts` — matches what REA documents;
+downloads engines during an analysis operation. The release URL and SHA-256 in
+`src/android/JadxRelease.ts` identify the audited JAR from the pinned source above;
 do not search npm for a package named `jadx-headless-mcp`: an unrelated,
 independently maintained project shares the name (and obtains an unverified
 platform binary at runtime), so an identically named install is not this JAR.
@@ -55,9 +53,9 @@ is needed. APKs and JARs are neither tracked nor included in npm packages.
 | Unblob | <https://github.com/onekey-sec/unblob> | 26.6.4 | `1fcc7a0a584a70a96c31f5a276c20944d199a089` | MIT, upstream `LICENSE` |
 
 Source remains unmodified in `third_party/binwalk` and `third_party/unblob`.
-Release records live in `src/firmware/FirmwareRelease.ts`; REA adapters own the
-CLI/report interpretation and lifecycle in `src/firmware/`. Caller-supplied
-executables retain their actual launcher digest and unknown source revision;
+Release records live in `src/contracts/firmware/firmwareToolRequirements.ts`;
+REA adapters own the CLI/report interpretation and lifecycle in `src/firmware/`.
+Caller-supplied executables retain their actual launcher digest and unknown source revision;
 version output alone does not establish source identity. REA does not bundle
 extractors or download/install firmware engines during analysis.
 

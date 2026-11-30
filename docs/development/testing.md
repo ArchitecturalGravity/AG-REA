@@ -1160,7 +1160,7 @@ unavailable coverage; a missing engine is not a pass.
 | MCP boundary | `tests/boundary/mcp/**` | MCP transport and tool-contract boundaries with isolated sessions and explicit cleanup                |
 | Acceptance   | `tests/acceptance/**`   | A compiled CLI or MCP journey; injected providers still make it integration                           |
 | Conformance  | `tests/conformance/**`  | Shared provider contracts, parameterized by declared capabilities and explicit opt-outs               |
-| Evaluation   | `tests/evaluation/**`   | Deterministic evaluator parsing, scoring, and report generation                                       |
+| Evaluation   | `tests/evaluation/**`   | Architecture/lint guards, test planning, verifier helpers, model evaluation and package behavior       |
 
 Colocated domain tests may import only their owning domain and inward
 dependencies. They do not construct sessions or servers and do not start
