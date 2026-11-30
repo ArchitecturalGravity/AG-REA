@@ -41,4 +41,4 @@ children: [
 - Locate compiled workflow tests, boundary regressions, composition tests, fixtures and evaluation support in their scopes.
 
 ### Notes
-- Use `/docs/development/testing.md` and `/vitest.config.ts` for test selection and discovery.
+- Use `/docs/development/testing.md` for test selection, `/scripts/lib/test-projects.mjs` for unique project ownership, and `/vitest.config.ts` for runner policy.

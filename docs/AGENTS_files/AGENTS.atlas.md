@@ -112,6 +112,12 @@ maps:
   - file: "/docs/AGENTS_files/maps/AGENTS.map.sqlite-database-snapshots.md"
     context: "SQLite runtime capability, database/WAL snapshot admission, bounded row/schema inspection and CLI/MCP parity."
 
+  - file: "/docs/AGENTS_files/maps/AGENTS.map.directory-decompilation-export.md"
+    context: "Directory decompilation selection, resumable output ownership and export verification."
+
+  - file: "/docs/AGENTS_files/maps/AGENTS.map.catalog-and-advertised-schemas.md"
+    context: "Catalog profile identity, discovery, advertised schema compatibility and generated summaries."
+
 routes:
   - file: "/docs/AGENTS_files/routes/AGENTS.route.tool-change.md"
     context: "Replay context for a recurring shared tool contract change."

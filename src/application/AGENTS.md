@@ -21,6 +21,7 @@ children: [
     "/src/application/artifacts/AGENTS.md",
     "/src/application/binary/AGENTS.md",
     "/src/application/binaryDiagnostics/AGENTS.md",
+    "/src/application/decompileDirectory/AGENTS.md",
     "/src/application/desktop/AGENTS.md",
     "/src/application/environment/AGENTS.md",
     "/src/application/investigation/AGENTS.md",
