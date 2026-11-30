@@ -98,6 +98,15 @@ maps:
   - file: "/docs/AGENTS_files/maps/AGENTS.map.model-artifact-evidence.md"
     context: "GGUF and safetensors metadata and tensor declarations, scoped file identity, partial Evidence and retained queries."
 
+  - file: "/docs/AGENTS_files/maps/AGENTS.map.ntfs-metadata.md"
+    context: "Offline NTFS MFT inventory and paired USN journal analysis, including digest-bound paging, record identity, correlation and coverage."
+
+  - file: "/docs/AGENTS_files/maps/AGENTS.map.binary-hardening.md"
+    context: "Static ELF, PE and Mach-O hardening declarations, per-image evidence, bounded reads and unknown states."
+
+  - file: "/docs/AGENTS_files/maps/AGENTS.map.javascript-source-maps.md"
+    context: "JavaScript source-map attribution across local artifact analysis, browser capture and offline generated-position tracing."
+
 routes:
   - file: "/docs/AGENTS_files/routes/AGENTS.route.tool-change.md"
     context: "Replay context for a recurring shared tool contract change."

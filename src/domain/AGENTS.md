@@ -25,6 +25,7 @@ children: [
     "/src/domain/managed/AGENTS.md",
     "/src/domain/native/AGENTS.md",
     "/src/domain/process/AGENTS.md",
+    "/src/domain/windows/AGENTS.md",
   ]
 ---
 
