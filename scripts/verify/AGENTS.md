@@ -29,7 +29,7 @@ children: []
 - Distinguish source-level architecture checks, real-provider exercises and advertised-schema checks.
 
 ### Inclusion
-- Resolve the runnable verifier from `/package.json` and its implementation here or the entry script in `/scripts/AGENTS.md`.
+- Resolve the runnable verifier from `/package.json`; follow its entry script under `/scripts/` to the implementation here.
 
 ### Notes
 - Use `/docs/development/testing.md` to establish what each lane proves.
