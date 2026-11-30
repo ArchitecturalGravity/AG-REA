@@ -32,4 +32,4 @@ children: []
 - Locate the provider, doctor and connection owner here.
 
 ### Notes
-- Use `/docs/providers/ida-provider.md` for supported operations; check Python queries under `bridge/ida/`.
+- Use `/docs/providers/ida-provider.md` for supported operations; resolve the read-only Python query producer in `/bridge/ida/hexrays_queries.py`.
