@@ -3,8 +3,8 @@ references: [
     "/docs/apk-signature.md",
     "/src/contracts/apkSignature/apkSignatureToolContracts.ts",
     "/src/application/apkSignature/ApkSignatureService.ts",
-    "/src/apkSignature/ApkSignatureProvider.ts",
-    "/src/domain/apkSignature/apkSignatureReport.ts",
+    "/src/apkSignature/AGENTS.md",
+    "/src/domain/apkSignature/AGENTS.md",
     "/src/domain/analysisView/apkSignatureView.ts",
     "/tests/acceptance/apkSignatureViewsCliMcp.test.ts",
   ]

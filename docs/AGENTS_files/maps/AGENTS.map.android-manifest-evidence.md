@@ -1,9 +1,8 @@
 ---
 references: [
     "/docs/guides/android/android-analysis.md",
-    "/src/domain/android/decodedAndroidManifest.ts",
+    "/src/domain/android/AGENTS.md",
     "/src/android/AndroidManifestComponents.ts",
-    "/src/domain/android/androidManifestComponents.ts",
     "/src/apktool/ApktoolDecodeOutput.ts",
     "/src/domain/analysisView/androidPackageView.ts",
     "/tests/boundary/android/androidManifestComponents.test.ts",

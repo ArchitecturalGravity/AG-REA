@@ -17,7 +17,9 @@ parent: "/src/AGENTS.md"
 path: "/src/domain/"
 children: [
     "/src/domain/analysisView/AGENTS.md",
+    "/src/domain/android/AGENTS.md",
     "/src/domain/apiContract/AGENTS.md",
+    "/src/domain/apkSignature/AGENTS.md",
     "/src/domain/apple/AGENTS.md",
     "/src/domain/desktop/AGENTS.md",
     "/src/domain/firmware/AGENTS.md",

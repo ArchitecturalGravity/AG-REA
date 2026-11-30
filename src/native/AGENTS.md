@@ -16,8 +16,10 @@ node: branch
 parent: "/src/AGENTS.md"
 path: "/src/native/"
 children: [
+    "/src/native/apple/AGENTS.md",
     "/src/native/elf/AGENTS.md",
     "/src/native/pe/AGENTS.md",
+    "/src/native/pwntools/AGENTS.md",
   ]
 ---
 

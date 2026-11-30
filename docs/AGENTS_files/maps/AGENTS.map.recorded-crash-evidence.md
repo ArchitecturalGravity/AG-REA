@@ -4,7 +4,7 @@ references: [
     "/src/domain/native/recordedCrash.ts",
     "/src/contracts/native/binaryDiagnosticsToolContracts.ts",
     "/src/application/binaryDiagnostics/RecordedCrashService.ts",
-    "/src/native/pwntools/PwntoolsRecordedCrashProvider.ts",
+    "/src/native/pwntools/AGENTS.md",
     "/scripts/verify-recorded-crash.mjs",
   ]
 ---

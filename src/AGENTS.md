@@ -18,6 +18,7 @@ path: "/src/"
 children: [
     "/src/adb/AGENTS.md",
     "/src/android/AGENTS.md",
+    "/src/apkSignature/AGENTS.md",
     "/src/application/AGENTS.md",
     "/src/artifacts/AGENTS.md",
     "/src/browser/AGENTS.md",
@@ -40,6 +41,7 @@ children: [
     "/src/kernel/AGENTS.md",
     "/src/kuna/AGENTS.md",
     "/src/main/AGENTS.md",
+    "/src/model/AGENTS.md",
     "/src/native/AGENTS.md",
     "/src/pcap/AGENTS.md",
     "/src/ports/AGENTS.md",

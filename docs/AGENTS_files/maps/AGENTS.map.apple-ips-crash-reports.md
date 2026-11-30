@@ -4,8 +4,7 @@ references: [
     "/src/contracts/native/binaryDiagnosticsToolContracts.ts",
     "/src/domain/native/appleIps.ts",
     "/src/application/binaryDiagnostics/AppleIpsService.ts",
-    "/src/native/apple/AppleIpsProvider.ts",
-    "/src/native/apple/AppleIpsMachOJoin.ts",
+    "/src/native/apple/AGENTS.md",
     "/tests/acceptance/appleIpsArmJoinCli.test.ts",
   ]
 ---
